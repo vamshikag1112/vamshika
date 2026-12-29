@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Atelier Rosé — Luxury nail art studio and handmade press-on nails boutique. Discover salon-grade press-on sets, bespoke nail art, and live studio appointments." />
+  <title>Atelier Rosé — Luxury Nail Art Studio &amp; Press-On Boutique</title>
+
+  <!-- Elegant Google Fonts: Cormorant Garamond (editorial serif) + Plus Jakarta Sans (clean sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <!-- Subtle top announcement bar -->
+  <div class="announcement-bar" role="region" aria-label="Store announcement">
+    <p>Complimentary silk prep kit &amp; express shipping on orders over ₹1,999 &nbsp;•&nbsp; Handcrafted in small batches</p>
+  </div>
+
+  <!-- ================= HEADER & NAVIGATION ================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#home" class="brand-logo" aria-label="Atelier Rosé Home">
+        <span class="brand-monogram" aria-hidden="true">AR</span>
+        <span class="brand-text">
+          <span class="brand-name">Atelier Rosé</span>
+          <span class="brand-tagline">Nail Art Studio &amp; Boutique</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#collections" class="nav-link">Collections</a></li>
+          <li><a href="#shop" class="nav-link">Shop</a></li>
+          <li><a href="#booking" class="nav-link">Appointments</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="searchJumpBtn" type="button" aria-label="Search nail sets" title="Search nail sets">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+          </svg>
+        </button>
+
+        <button class="cart-btn" id="openCartBtn" type="button" aria-label="Open shopping cart" aria-controls="cartDrawer" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 8h12l-1.2 12H7.2L6 8Z"></path>
+            <path d="M9 8V6a3 3 0 0 1 6 0v2"></path>
+          </svg>
+          <span class="cart-label">Bag</span>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+
+        <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primaryNav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero" id="home">
+      <div class="hero-media" aria-hidden="true">
+        <img src="images/hero-nails.jpg" alt="" class="hero-bg-img" />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <p class="eyebrow reveal">Handcrafted Press-Ons &amp; Private Nail Studio</p>
+        <h1 class="hero-title reveal">Your Nails, Your Style, Your Statement.</h1>
+        <p class="hero-subtitle reveal">
+          Discover salon-grade handmade press-on nails sculpted in soft blush, pearl chrome, and couture bridal finishes — or unwind with a bespoke live manicure at Atelier Rosé.
+        </p>
+
+        <div class="hero-cta-group reveal">
+          <a href="#shop" class="btn btn-primary">Shop Now</a>
+          <a href="#booking" class="btn btn-secondary">Book Appointment</a>
+        </div>
+
+        <div class="hero-metrics reveal" aria-label="Studio highlights">
+          <div class="metric-item">
+            <span class="metric-value">14-Day</span>
+            <span class="metric-label">Salon-grade reusable wear</span>
+          </div>
+          <div class="metric-divider" aria-hidden="true"></div>
+          <div class="metric-item">
+            <span class="metric-value">24 Sizes</span>
+            <span class="metric-label">Tailored per box for a seamless fit</span>
+          </div>
+          <div class="metric-divider" aria-hidden="true"></div>
+          <div class="metric-item">
+            <span class="metric-value">4.9 ★</span>
+            <span class="metric-label">Loved by 3,400+ clients</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FEATURED COLLECTIONS ================= -->
+    <section class="section collections-section" id="collections">
+      <div class="container">
+        <div class="section-header center reveal">
+          <p class="eyebrow">Curated Aesthetics</p>
+          <h2 class="section-title">Featured Nail Collections</h2>
+          <p class="section-subtitle">
+            Each collection is hand-painted in layered soft gel so every curve catches the light like a fresh studio manicure.
+          </p>
+        </div>
+
+        <div class="collections-grid">
+          <button class="collection-card reveal" type="button" data-collection-filter="French Tip Nails">
+            <div class="collection-img-wrap">
+              <img src="images/prod-french-blush.jpg" alt="French Tip Nails collection" loading="lazy" />
+            </div>
+            <div class="collection-info">
+              <span class="collection-count">Timeless Classic</span>
+              <h3>French Tip Nails</h3>
+              <span class="collection-link">Explore Set <span aria-hidden="true">→</span></span>
+            </div>
+          </button>
+
+          <button class="collection-card reveal" type="button" data-collection-filter="Chrome Nails">
+            <div class="collection-img-wrap">
+              <img src="images/prod-chrome-pearl.jpg" alt="Chrome Nails collection" loading="lazy" />
+            </div>
+            <div class="collection-info">
+              <span class="collection-count">Mirror Sheen</span>
+              <h3>Glazed Chrome</h3>
+              <span class="collection-link">Explore Set <span aria-hidden="true">→</span></span>
+            </div>
+          </button>
+
+          <button class="collection-card reveal" type="button" data-collection-filter="Bridal Nails">
+            <div class="collection-img-wrap">
+              <img src="images/prod-bridal-lace.jpg" alt="Bridal Nails collection" loading="lazy" />
+            </div>
+            <div class="collection-info">
+              <span class="collection-count">Couture Edition</span>
+              <h3>Bridal Atelier</h3>
+              <span class="collection-link">Explore Set <span aria-hidden="true">→</span></span>
+            </div>
+          </button>
+
+          <button class="collection-card reveal" type="button" data-collection-filter="Minimalist Nails">
+            <div class="collection-img-wrap">
+              <img src="images/prod-minimalist-nude.jpg" alt="Minimalist Nails collection" loading="lazy" />
+            </div>
+            <div class="collection-info">
+              <span class="collection-count">Quiet Luxury</span>
+              <h3>Minimalist Nudes</h3>
+              <span class="collection-link">Explore Set <span aria-hidden="true">→</span></span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BEST-SELLING PRESS-ON NAILS ================= -->
+    <section class="section bestsellers-section" id="bestsellers">
+      <div class="container">
+        <div class="section-header split reveal">
+          <div>
+            <p class="eyebrow">Signature Favorites</p>
+            <h2 class="section-title">Best-Selling Press-On Nails</h2>
+          </div>
+          <a href="#shop" class="btn btn-text">View Full Boutique <span aria-hidden="true">→</span></a>
+        </div>
+
+        <div class="products-grid" id="bestsellersGrid" aria-live="polite">
+          <!-- Dynamically populated by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FULL SHOP / PRODUCTS SECTION ================= -->
+    <section class="section shop-section" id="shop">
+      <div class="container">
+        <div class="section-header center reveal">
+          <p class="eyebrow">Online Boutique</p>
+          <h2 class="section-title">Shop Handmade Nail Sets</h2>
+          <p class="section-subtitle">
+            Every set includes 24 reusable tips, precision cuticle pusher, mini file, alcohol prep pads, sticky tabs, and salon brush-on glue.
+          </p>
+        </div>
+
+        <!-- Shop Toolbar: Search & Sort -->
+        <div class="shop-controls reveal">
+          <div class="search-field">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+            </svg>
+            <input type="search" id="productSearch" placeholder="Search press-ons, bridal, chrome, velvet..." aria-label="Search products" />
+            <button type="button" id="clearSearchBtn" class="clear-search-btn" aria-label="Clear search" hidden>×</button>
+          </div>
+
+          <div class="sort-control">
+            <label for="productSort">Sort by</label>
+            <select id="productSort" aria-label="Sort products">
+              <option value="featured">Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="name-asc">Name: A to Z</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Category Filter Chips -->
+        <div class="category-filters reveal" id="categoryFilters" role="tablist" aria-label="Filter products by category">
+          <!-- Dynamically populated by script.js -->
+        </div>
+
+        <div class="shop-meta reveal">
+          <p id="resultsCount">Showing 9 luxury sets</p>
+        </div>
+
+        <!-- Full Product Grid -->
+        <div class="products-grid" id="shopGrid" aria-live="polite">
+          <!-- Dynamically populated by script.js -->
+        </div>
+
+        <div class="empty-state" id="emptyProductsState" hidden>
+          <p class="empty-icon" aria-hidden="true">✧</p>
+          <h3>No nail sets match your search</h3>
+          <p>Try exploring another category or clearing your search filter.</p>
+          <button type="button" class="btn btn-secondary" id="resetFiltersBtn">Reset Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= STUDIO RITUAL BANNER ================= -->
+    <section class="studio-banner reveal">
+      <div class="container studio-banner-inner">
+        <div>
+          <p class="eyebrow">Bespoke Experience</p>
+          <h2>Custom Sizing &amp; Bridal Consultation</h2>
+          <p>
+            Planning a wedding, editorial shoot, or milestone celebration? Work one-on-one with our lead nail artists to match your outfit, undertones, and exact nail beds.
+          </p>
+        </div>
+        <a href="#booking" class="btn btn-light">Reserve Your Session</a>
+      </div>
+    </section>
+
+    <!-- ================= LIVE APPOINTMENT BOOKING ================= -->
+    <section class="section booking-section" id="booking">
+      <div class="container">
+        <div class="section-header center reveal">
+          <p class="eyebrow">In-Studio Sessions</p>
+          <h2 class="section-title">Book Your Nail Appointment</h2>
+          <p class="section-subtitle">
+            Choose your preferred treatment, date, and time window at our sunlit studio lounge.
+          </p>
+        </div>
+
+        <!-- Honest transparency banner for frontend-only demo state -->
+        <div class="demo-notice reveal" role="note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"></circle>
+            <line x1="12" y1="8" x2="12" y2="12"></line>
+            <circle cx="12" cy="16" r="0.6" fill="currentColor"></circle>
+          </svg>
+          <p>
+            <strong>Demo Availability Notice:</strong> Appointments booked here are saved locally in your browser to preview the booking flow. Real-time multi-customer slot synchronization is not yet connected to a live salon backend (ready for Firebase or Supabase integration).
+          </p>
+        </div>
+
+        <div class="booking-layout">
+          <!-- Booking Form Card -->
+          <div class="booking-card reveal" id="bookingFormWrapper">
+            <form id="bookingForm" novalidate>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="bookName">Full Name <span class="req">*</span></label>
+                  <input type="text" id="bookName" name="name" placeholder="Ananya Sharma" required />
+                  <small class="field-error" id="errBookName"></small>
+                </div>
+
+                <div class="form-group">
+                  <label for="bookEmail">Email Address <span class="req">*</span></label>
+                  <input type="email" id="bookEmail" name="email" placeholder="ananya@example.com" required />
+                  <small class="field-error" id="errBookEmail"></small>
+                </div>
+
+                <div class="form-group">
+                  <label for="bookPhone">Phone Number <span class="req">*</span></label>
+                  <input type="tel" id="bookPhone" name="phone" placeholder="+91 98765 43210" required />
+                  <small class="field-error" id="errBookPhone"></small>
+                </div>
+
+                <div class="form-group">
+                  <label for="bookService">Select Service <span class="req">*</span></label>
+                  <select id="bookService" name="service" required>
+                    <option value="">Choose a treatment...</option>
+                    <!-- Populated cleanly in script.js -->
+                  </select>
+                  <small class="field-error" id="errBookService"></small>
+                </div>
+
+                <div class="form-group full-width">
+                  <label for="bookDate">Preferred Appointment Date <span class="req">*</span></label>
+                  <input type="date" id="bookDate" name="date" required />
+                  <small class="field-hint">Past dates are disabled. Studio is open Tuesday – Sunday (Closed Mondays).</small>
+                  <small class="field-error" id="errBookDate"></small>
+                </div>
+
+                <div class="form-group full-width">
+                  <div class="slots-header">
+                    <label>Available Time Slots <span class="req">*</span></label>
+                    <span class="slots-legend">
+                      <span class="dot available"></span> Available
+                      <span class="dot booked"></span> Reserved (demo)
+                    </span>
+                  </div>
+                  <div class="time-slots-grid" id="timeSlotsGrid" role="group" aria-label="Available appointment time slots">
+                    <p class="slots-placeholder">Select a date above to view time slots.</p>
+                  </div>
+                  <small class="field-error" id="errBookSlot"></small>
+                </div>
+
+                <div class="form-group full-width">
+                  <label for="bookNotes">Design Inspiration &amp; Notes</label>
+                  <textarea id="bookNotes" name="notes" rows="3" placeholder="Tell us about your preferred nail shape, colors, bridal outfit tones, or allergies..."></textarea>
+                </div>
+              </div>
+
+              <div class="booking-service-summary" id="selectedServiceSummary" hidden>
+                <div>
+                  <span class="summary-kicker">Selected Treatment</span>
+                  <strong id="summaryServiceName">—</strong>
+                </div>
+                <div class="summary-price-meta">
+                  <span id="summaryServiceDuration">—</span>
+                  <strong id="summaryServicePrice">₹0</strong>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block">Confirm Demo Appointment</button>
+            </form>
+          </div>
+
+          <!-- Booking Confirmation & Saved Bookings Sidebar -->
+          <div class="booking-sidebar reveal">
+            <!-- Confirmation Panel (revealed after submit) -->
+            <div class="confirmation-card" id="bookingConfirmation" hidden>
+              <div class="confirm-icon" aria-hidden="true">✓</div>
+              <p class="eyebrow">Request Recorded Locally</p>
+              <h3>We’ve Saved Your Booking Preview</h3>
+              <p class="confirm-ref-wrap">
+                Reference ID: <strong id="confirmRefCode">AR-2026-0000</strong>
+              </p>
+
+              <dl class="confirm-details" id="confirmDetailsList"></dl>
+
+              <p class="confirm-footnote">
+                Reminder: This is a local browser reservation preview. In production, a live confirmation email &amp; SMS will be dispatched once connected to Firebase/Supabase.
+              </p>
+
+              <div class="confirm-actions">
+                <button type="button" class="btn btn-secondary" id="bookAnotherBtn">Book Another</button>
+                <button type="button" class="btn btn-outline-danger" id="cancelLatestBookingBtn">Cancel Booking</button>
+              </div>
+            </div>
+
+            <!-- Service Menu Card -->
+            <div class="service-menu-card">
+              <p class="eyebrow">Studio Menu</p>
+              <h3>Signature Treatments</h3>
+              <ul class="service-menu-list" id="serviceMenuList">
+                <!-- Dynamically populated by script.js -->
+              </ul>
+            </div>
+
+            <!-- My Local Bookings List -->
+            <div class="my-bookings-card" id="myBookingsCard" hidden>
+              <div class="my-bookings-header">
+                <h3>Saved Appointments</h3>
+                <span class="count-pill" id="savedBookingsCount">0</span>
+              </div>
+              <ul class="saved-bookings-list" id="savedBookingsList"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT US / BRAND STORY ================= -->
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <div class="about-img-frame">
+            <img src="images/about-atelier.jpg" alt="Atelier Rosé handmade press-on nail studio tools and nail sets" loading="lazy" />
+          </div>
+          <div class="about-floating-note">
+            <span class="note-kicker">Crafted by Hand</span>
+            <p>“Every set passes through 5 layers of soft builder gel for natural flexibility and jewel-like gloss.”</p>
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <p class="eyebrow">Our Story</p>
+          <h2 class="section-title">Beauty in the Quietest Details</h2>
+          <p>
+            Atelier Rosé began with a simple conviction: exquisite nail art should feel like wearing fine jewelry — effortless, personal, and crafted with intention. Born inside a sunlit boutique studio, our team blends traditional nail artistry with modern gel-press innovation.
+          </p>
+          <p>
+            Whether you visit us for a slow afternoon manicure or slip on our reusable handmade press-on sets before an evening out, every piece is designed to celebrate creativity, confidence, and self-expression without compromising the health of your natural nails.
+          </p>
+
+          <div class="values-grid">
+            <div class="value-item">
+              <h4>Cruelty-Free &amp; HEMA-Free</h4>
+              <p>Gentle salon-grade soft gels formulated for sensitive nail beds and lasting shine.</p>
+            </div>
+            <div class="value-item">
+              <h4>Reusable Craftsmanship</h4>
+              <p>Wear each handmade set up to 5 times with our gentle soak-off adhesive kit.</p>
+            </div>
+            <div class="value-item">
+              <h4>Bespoke Sizing</h4>
+              <p>Curated 24-tip range and custom sizing consultations for a seamless cuticle hug.</p>
+            </div>
+            <div class="value-item">
+              <h4>Artisan Studio</h4>
+              <p>Intimate, calm salon sessions featuring micro-painting, chrome glazing, and bridal couture.</p>
+            </div>
+          </div>
+
+          <a href="#contact" class="btn btn-secondary">Connect With the Studio</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TESTIMONIALS ================= -->
+    <section class="section testimonials-section" id="testimonials">
+      <div class="container">
+        <div class="section-header center reveal">
+          <p class="eyebrow">Client Love</p>
+          <h2 class="section-title">Words From Our Muses</h2>
+          <p class="section-subtitle">
+            Real stories from brides, stylists, and everyday beauty lovers who wear Atelier Rosé.
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card reveal">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>
+              “I wore the Ivory Lace Couture set for my reception and everyone was convinced they were custom salon extensions. Still looks flawless after my honeymoon!”
+            </blockquote>
+            <div class="testimonial-author">
+              <span class="author-avatar" aria-hidden="true">M</span>
+              <div>
+                <strong>Meera Kapoor</strong>
+                <span>Bridal Client • Mumbai</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>
+              “The Glazed Pearl Veil nails catch sunlight in the softest rose-champagne glow. The sizing kit made application take literally 10 minutes at home.”
+            </blockquote>
+            <div class="testimonial-author">
+              <span class="author-avatar" aria-hidden="true">R</span>
+              <div>
+                <strong>Rhea Nair</strong>
+                <span>Press-On Collector • Bengaluru</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>
+              “Booking a studio session felt like visiting a luxury skincare sanctuary. Soft music, warm tea, and the cleanest micro-French lines I have ever seen.”
+            </blockquote>
+            <div class="testimonial-author">
+              <span class="author-avatar" aria-hidden="true">S</span>
+              <div>
+                <strong>Sanya Malhotra</strong>
+                <span>Studio Regular • New Delhi</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= INSTAGRAM GALLERY ================= -->
+    <section class="section gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-header split reveal">
+          <div>
+            <p class="eyebrow">@atelierrose.nails</p>
+            <h2 class="section-title">Styled by Our Community</h2>
+          </div>
+          <a href="#contact" class="btn btn-text">Follow on Instagram <span aria-hidden="true">→</span></a>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <!-- Populated by script.js for interactive lightbox viewing -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= NEWSLETTER ================= -->
+    <section class="section newsletter-section" id="newsletter">
+      <div class="container">
+        <div class="newsletter-card reveal">
+          <p class="eyebrow">The Rosé Edit</p>
+          <h2>Receive 10% Off Your First Nail Set</h2>
+          <p>
+            Join our private list for early access to limited seasonal drops, nail care rituals, and priority studio appointments.
+          </p>
+
+          <form class="newsletter-form" id="newsletterForm" novalidate>
+            <label for="newsletterEmail" class="sr-only">Email address</label>
+            <input type="email" id="newsletterEmail" placeholder="Enter your email address" required />
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+          <p class="form-note" id="newsletterMessage" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT SECTION ================= -->
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <p class="eyebrow">Visit &amp; Connect</p>
+          <h2 class="section-title">We’d Love to Hear From You</h2>
+          <p>
+            Questions about custom bridal sizing, wholesale orders, or studio availability? Reach out directly and our concierge will respond within 24 hours.
+          </p>
+
+          <div class="contact-cards">
+            <div class="contact-item">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                  <path d="m3 7 9 6 9-6"></path>
+                </svg>
+              </span>
+              <div>
+                <span class="contact-label">Email</span>
+                <a href="mailto:hello@atelierrose.example">hello@atelierrose.example</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11Z"></path>
+                  <circle cx="12" cy="10" r="2.5"></circle>
+                </svg>
+              </span>
+              <div>
+                <span class="contact-label">Studio Location (Placeholder)</span>
+                <p>14 Rose Courtyard, Pali Hill, Bandra West, Mumbai 400050</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"></circle>
+                  <path d="M12 7v5l3 2"></path>
+                </svg>
+              </span>
+              <div>
+                <span class="contact-label">Studio Hours</span>
+                <p>Tue – Sun: 10:30 AM – 8:00 PM &nbsp;|&nbsp; Mon: Closed</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-social-actions">
+            <a href="https://wa.me/919800000000?text=Hi%20Atelier%20Ros%C3%A9%2C%20I%20would%20love%20to%20inquire%20about%20nail%20sets%20or%20an%20appointment." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 11.5a8.5 8.5 0 0 1-12.5 7.5L3 20l1.1-4.3A8.5 8.5 0 1 1 20 11.5Z"></path>
+                <path d="M9.5 9.2c.2-.5.5-.5.8-.5h.5c.2 0 .4.1.5.4l.7 1.6c.1.3 0 .5-.2.7l-.4.4c-.2.2-.2.4 0 .7.4.7 1 1.4 1.8 1.9.3.2.5.1.7-.1l.5-.6c.2-.2.4-.2.7-.1l1.5.7c.3.1.4.3.4.5 0 .7-.4 1.4-1.2 1.7-.7.2-1.6.1-2.8-.4-1.5-.6-2.9-2-3.7-3.4-.7-1.2-1-2.3-.8-3.5Z"></path>
+              </svg>
+              WhatsApp Concierge
+            </a>
+            <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                <circle cx="12" cy="12" r="4"></circle>
+                <circle cx="17.5" cy="6.5" r="0.7" fill="currentColor"></circle>
+              </svg>
+              Instagram
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-card reveal">
+          <h3>Send a Message</h3>
+          <form id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="contactName">Your Name <span class="req">*</span></label>
+              <input type="text" id="contactName" placeholder="Priya Desai" required />
+              <small class="field-error" id="errContactName"></small>
+            </div>
+            <div class="form-group">
+              <label for="contactEmail">Email Address <span class="req">*</span></label>
+              <input type="email" id="contactEmail" placeholder="priya@example.com" required />
+              <small class="field-error" id="errContactEmail"></small>
+            </div>
+            <div class="form-group">
+              <label for="contactTopic">Subject</label>
+              <select id="contactTopic">
+                <option value="Custom Press-On Inquiry">Custom Press-On Inquiry</option>
+                <option value="Bridal Booking Consultation">Bridal Booking Consultation</option>
+                <option value="Order & Sizing Help">Order &amp; Sizing Help</option>
+                <option value="General Question">General Question</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="contactMessage">Message <span class="req">*</span></label>
+              <textarea id="contactMessage" rows="4" placeholder="How can our nail artists assist you?" required></textarea>
+              <small class="field-error" id="errContactMessage"></small>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand-logo">
+          <span class="brand-monogram" aria-hidden="true">AR</span>
+          <span class="brand-text">
+            <span class="brand-name">Atelier Rosé</span>
+            <span class="brand-tagline">Nail Art Studio &amp; Boutique</span>
+          </span>
+        </a>
+        <p class="footer-about">
+          Luxury handmade press-on nails and serene in-studio manicures crafted for modern femininity, self-expression, and effortless beauty.
+        </p>
+        <div class="footer-socials">
+          <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.7" fill="currentColor"></circle></svg>
+          </a>
+          <a href="https://pinterest.com/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"></circle><path d="M9.5 19 11 12.5"></path><path d="M10.5 11.5c0-2 1.2-3.5 3-3.5s2.5 1.2 2.5 2.7c0 1.8-1 3.3-2.5 3.3-.8 0-1.4-.4-1.6-1"></path></svg>
+          </a>
+          <a href="https://wa.me/919800000000" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 11.5a8.5 8.5 0 0 1-12.5 7.5L3 20l1.1-4.3A8.5 8.5 0 1 1 20 11.5Z"></path></svg>
+          </a>
+          <a href="mailto:hello@atelierrose.example" aria-label="Email Atelier Rosé">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Boutique</h4>
+        <ul>
+          <li><a href="#shop" data-footer-filter="Press-on Nails">Press-on Nails</a></li>
+          <li><a href="#shop" data-footer-filter="Handmade Nail Sets">Handmade Nail Sets</a></li>
+          <li><a href="#shop" data-footer-filter="Bridal Nails">Bridal Nails</a></li>
+          <li><a href="#shop" data-footer-filter="Chrome Nails">Chrome Nails</a></li>
+          <li><a href="#shop" data-footer-filter="French Tip Nails">French Tip Nails</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Studio</h4>
+        <ul>
+          <li><a href="#booking">Book Appointment</a></li>
+          <li><a href="#about">Our Story</a></li>
+          <li><a href="#gallery">Lookbook Gallery</a></li>
+          <li><a href="#testimonials">Client Reviews</a></li>
+          <li><a href="#contact">Contact Concierge</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul class="footer-contact-list">
+          <li>14 Rose Courtyard, Pali Hill</li>
+          <li>Bandra West, Mumbai 400050</li>
+          <li><a href="mailto:hello@atelierrose.example">hello@atelierrose.example</a></li>
+          <li>Tue – Sun · 10:30 AM – 8:00 PM</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="currentYear">2026</span> Atelier Rosé. All rights reserved. Crafted with soft gel &amp; care.</p>
+      <p class="footer-note">Demo storefront · Ready for Firebase/Supabase &amp; Razorpay integration.</p>
+    </div>
+  </footer>
+
+  <!-- ================= SHOPPING CART DRAWER ================= -->
+  <div class="overlay" id="drawerOverlay" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag" aria-hidden="true">
+    <div class="cart-drawer-header">
+      <div>
+        <h2>Your Beauty Bag</h2>
+        <span class="cart-subcount" id="cartDrawerCount">0 items</span>
+      </div>
+      <button type="button" class="close-btn" id="closeCartBtn" aria-label="Close shopping cart">×</button>
+    </div>
+
+    <!-- Free shipping progress bar -->
+    <div class="shipping-bar" id="shippingBar">
+      <p id="shippingBarText">Add ₹1,999 more for complimentary express shipping</p>
+      <div class="shipping-track">
+        <div class="shipping-fill" id="shippingBarFill"></div>
+      </div>
+    </div>
+
+    <div class="cart-items-body" id="cartItemsContainer">
+      <!-- Dynamically rendered by script.js -->
+    </div>
+
+    <div class="cart-drawer-footer" id="cartDrawerFooter">
+      <div class="cart-totals">
+        <div class="total-row">
+          <span>Subtotal</span>
+          <span id="cartSubtotal">₹0</span>
+        </div>
+        <div class="total-row">
+          <span>Shipping</span>
+          <span id="cartShipping">₹149</span>
+        </div>
+        <div class="total-row grand-total">
+          <span>Total</span>
+          <span id="cartTotal">₹0</span>
+        </div>
+      </div>
+      <button type="button" class="btn btn-primary btn-block" id="openCheckoutBtn">Proceed to Checkout</button>
+      <button type="button" class="btn btn-text btn-block" id="continueShoppingBtn">Continue Browsing</button>
+    </div>
+  </aside>
+
+  <!-- ================= QUICK VIEW PRODUCT MODAL ================= -->
+  <div class="modal-backdrop" id="quickViewModal" role="dialog" aria-modal="true" aria-labelledby="qvTitle" hidden>
+    <div class="modal-dialog quick-view-dialog">
+      <button type="button" class="close-btn modal-close" data-close-modal="quickViewModal" aria-label="Close product details">×</button>
+      <div class="qv-content" id="qvContent">
+        <!-- Dynamically populated by script.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= CHECKOUT MODAL ================= -->
+  <div class="modal-backdrop" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle" hidden>
+    <div class="modal-dialog checkout-dialog">
+      <button type="button" class="close-btn modal-close" data-close-modal="checkoutModal" aria-label="Close checkout">×</button>
+
+      <div id="checkoutFormState">
+        <div class="checkout-header">
+          <p class="eyebrow">Atelier Rosé Checkout</p>
+          <h2 id="checkoutTitle">Complete Your Order</h2>
+        </div>
+
+        <div class="checkout-layout">
+          <form id="checkoutForm" class="checkout-form" novalidate>
+            <h3>Customer &amp; Delivery Details</h3>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="coName">Full Name <span class="req">*</span></label>
+                <input type="text" id="coName" placeholder="Ananya Sharma" required />
+                <small class="field-error" id="errCoName"></small>
+              </div>
+              <div class="form-group">
+                <label for="coEmail">Email <span class="req">*</span></label>
+                <input type="email" id="coEmail" placeholder="ananya@example.com" required />
+                <small class="field-error" id="errCoEmail"></small>
+              </div>
+              <div class="form-group">
+                <label for="coPhone">Phone <span class="req">*</span></label>
+                <input type="tel" id="coPhone" placeholder="+91 98765 43210" required />
+                <small class="field-error" id="errCoPhone"></small>
+              </div>
+              <div class="form-group">
+                <label for="coPin">PIN Code <span class="req">*</span></label>
+                <input type="text" id="coPin" maxlength="6" placeholder="400050" required />
+                <small class="field-error" id="errCoPin"></small>
+              </div>
+              <div class="form-group full-width">
+                <label for="coAddress">Shipping Address <span class="req">*</span></label>
+                <input type="text" id="coAddress" placeholder="Flat, Building, Street, Landmark" required />
+                <small class="field-error" id="errCoAddress"></small>
+              </div>
+              <div class="form-group">
+                <label for="coCity">City <span class="req">*</span></label>
+                <input type="text" id="coCity" placeholder="Mumbai" required />
+                <small class="field-error" id="errCoCity"></small>
+              </div>
+              <div class="form-group">
+                <label for="coState">State <span class="req">*</span></label>
+                <input type="text" id="coState" placeholder="Maharashtra" required />
+                <small class="field-error" id="errCoState"></small>
+              </div>
+            </div>
+
+            <div class="payment-placeholder">
+              <h3>Payment Method</h3>
+              <p class="payment-disclaimer">
+                Demo checkout — prepared for future <strong>Razorpay / Stripe</strong> payment gateway integration. No real payment is processed.
+              </p>
+              <div class="payment-options">
+                <label class="payment-option">
+                  <input type="radio" name="paymentMethod" value="UPI (Gateway Placeholder)" checked />
+                  <span>UPI / GPay / PhonePe</span>
+                </label>
+                <label class="payment-option">
+                  <input type="radio" name="paymentMethod" value="Card (Gateway Placeholder)" />
+                  <span>Credit / Debit Card</span>
+                </label>
+                <label class="payment-option">
+                  <input type="radio" name="paymentMethod" value="Cash on Delivery" />
+                  <span>Cash on Delivery</span>
+                </label>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">Place Demo Order</button>
+          </form>
+
+          <aside class="checkout-summary">
+            <h3>Order Summary</h3>
+            <ul class="checkout-items-list" id="checkoutItemsList"></ul>
+            <div class="cart-totals">
+              <div class="total-row">
+                <span>Subtotal</span>
+                <span id="coSubtotal">₹0</span>
+              </div>
+              <div class="total-row">
+                <span>Shipping</span>
+                <span id="coShipping">₹0</span>
+              </div>
+              <div class="total-row grand-total">
+                <span>Total Amount</span>
+                <span id="coTotal">₹0</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <!-- Order Confirmation State -->
+      <div class="order-success-state" id="orderSuccessState" hidden>
+        <div class="confirm-icon" aria-hidden="true">✓</div>
+        <p class="eyebrow">Demo Order Recorded</p>
+        <h2>Thank You for Choosing Atelier Rosé</h2>
+        <p class="confirm-ref-wrap">Order Reference: <strong id="orderRefCode">ORD-AR-0000</strong></p>
+        <p class="order-success-copy" id="orderSuccessSummary"></p>
+        <p class="confirm-footnote">
+          No card or UPI account was charged. Connect <code>PaymentGatewayAdapter</code> in <code>script.js</code> to Razorpay or Stripe to enable live payments.
+        </p>
+        <button type="button" class="btn btn-primary" id="finishOrderBtn">Return to Boutique</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= GALLERY LIGHTBOX MODAL ================= -->
+  <div class="modal-backdrop" id="lightboxModal" role="dialog" aria-modal="true" aria-label="Gallery preview" hidden>
+    <div class="modal-dialog lightbox-dialog">
+      <button type="button" class="close-btn modal-close" data-close-modal="lightboxModal" aria-label="Close image preview">×</button>
+      <img src="" alt="" id="lightboxImg" />
+      <div class="lightbox-caption">
+        <p id="lightboxTitle"></p>
+        <span id="lightboxHandle">@atelierrose.nails</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= TOAST NOTIFICATIONS ================= -->
+  <div class="toast-container" id="toastContainer" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
